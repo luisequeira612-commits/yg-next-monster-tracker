@@ -131,14 +131,35 @@
     videos=Array.isArray(data.videos)?data.videos:[];
     $("#updated").textContent="ÚLTIMA CAPTURA · "+(data.updated ? new Date(data.updated).toLocaleString("es-NI",{dateStyle:"medium",timeStyle:"short",timeZone:"America/Managua"})+" (MANAGUA)" : "PENDIENTE");
     $("#subscribers").textContent=data.channel?.hidden_subscribers?"Ocultos":fmt(data.channel?.subscribers);
-    $("#subscriber-growth").textContent=signed(data.subscribers_gained_last_day,"en 24 h");
+    const subscriberDelta=data.subscribers_gained_last_day;
+    $("#subscriber-growth").textContent=data.channel?.hidden_subscribers
+      ? "Crecimiento no disponible"
+      : subscriberDelta==null
+        ? "Recopilando historial"
+        : Number(subscriberDelta)===0
+          ? "Sin cambio detectable · dato redondeado"
+          : signed(subscriberDelta,"en 24 h")+" · dato redondeado";
     $("#hour-growth").textContent=fmt(data.views_gained_last_hour);
     $("#video-count").textContent=fmt(data.channel?.video_count);
     $("#total-views").textContent=short.format(Number(data.channel?.total_views)||0)+" vistas del canal";
     $("#video-total").textContent=short.format(Number(data.total_video_views)||0);
-    $("#daily-growth").textContent=data.subscribers_gained_last_day==null?"—":signed(data.subscribers_gained_last_day,"");
-    $("#growth-caption").textContent=data.subscribers_gained_last_day==null?"Se activará cuando el historial tenga capturas separadas por aproximadamente 24 horas.":"Cambio neto de suscriptores durante las últimas 24 horas.";
-    $("#data-status").textContent=data.growth_available?"HISTORIAL ACTIVO":"RECOPILANDO HISTORIAL";
+    $("#daily-growth").textContent=data.channel?.hidden_subscribers
+      ? "N/D"
+      : subscriberDelta==null
+        ? "—"
+        : Number(subscriberDelta)===0
+          ? "Sin cambio"
+          : signed(subscriberDelta,"");
+    $("#growth-caption").textContent=data.channel?.hidden_subscribers
+      ? "YouTube no publica el total de suscriptores de este canal."
+      : subscriberDelta==null
+        ? "Esperando una captura comparable de hace aproximadamente 24 horas."
+        : Number(subscriberDelta)===0
+          ? "No se detectó variación en el dato público. Esto no demuestra que no haya nuevos suscriptores: YouTube redondea el contador a tres cifras significativas."
+          : "Variación visible en el contador público durante las últimas 24 horas. La cifra está redondeada por YouTube.";
+    $("#data-status").textContent=data.growth_available
+      ? "HISTORIAL ACTIVO · SUSCRIPTORES REDONDEADOS"
+      : "RECOPILANDO HISTORIAL";
     $("#video-summary").textContent=videos.length+" VÍDEOS DETECTADOS · ACTUALIZACIÓN CADA 15 MIN";
     const notice=$("#notice");
     if(data.demo){notice.hidden=false;notice.textContent="Panel en modo de demostración: esperando la primera captura real de estadísticas.";}else{notice.hidden=true;}

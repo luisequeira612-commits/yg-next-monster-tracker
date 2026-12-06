@@ -36,7 +36,7 @@ No se debe copiar la clave a archivos, commits ni a la página pública. La API 
 ## Crecimiento
 
 - **Vistas por hora:** diferencia entre la captura actual y otra tomada aproximadamente una hora antes, normalizada a una hora.
-- **Suscriptores por día:** diferencia entre la captura actual y otra de aproximadamente 24 horas antes.
+- **Suscriptores por día:** diferencia entre la captura actual y otra de aproximadamente 24 horas antes. YouTube redondea el contador público a tres cifras significativas; por eso un resultado `0` significa «sin cambio detectable», no necesariamente cero altas o bajas. Los cambios pequeños pueden quedar ocultos por el redondeo.
 - Los indicadores permanecen como “recopilando historial” hasta disponer de capturas suficientes. Las cifras de suscriptores pueden estar redondeadas u ocultas por YouTube.
 
 ## Cuota y frecuencia
