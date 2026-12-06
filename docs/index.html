@@ -160,7 +160,6 @@
     $("#data-status").textContent=data.growth_available
       ? "HISTORIAL ACTIVO · SUSCRIPTORES REDONDEADOS"
       : "RECOPILANDO HISTORIAL";
-    $("#data-status").textContent=data.growth_available?"HISTORIAL ACTIVO":"RECOPILANDO HISTORIAL";
     $("#video-summary").textContent=videos.length+" VÍDEOS DETECTADOS · ACTUALIZACIÓN CADA 15 MIN";
     const notice=$("#notice");
     if(data.demo){notice.hidden=false;notice.textContent="Panel en modo de demostración: esperando la primera captura real de estadísticas.";}else{notice.hidden=true;}
