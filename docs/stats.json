@@ -2,8 +2,8 @@
   "demo": false,
   "group": "YG NEXT MONSTER",
   "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
-  "updated": "2026-12-26T11:01:00.574297Z",
-  "updated_kst_text": "26 Dec 2026 · 20:01 KST",
+  "updated": "2026-12-26T11:16:01.496392Z",
+  "updated_kst_text": "26 Dec 2026 · 20:16 KST",
   "channel": {
     "id": "UCoIxDbJxrYmARUNxHRsZuYw",
     "title": "YG NEXT MONSTER",
@@ -17,25 +17,25 @@
       "id": "s_R_ULZaYpk",
       "title": "YG NEXT MONSTER | KAYCI - ‘When We Were Young’",
       "published_at": "2026-04-30T03:00:00Z",
-      "views": 27076247,
+      "views": 27076303,
       "thumbnail": "https://i.ytimg.com/vi/s_R_ULZaYpk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s_R_ULZaYpk",
-      "views_gained_last_hour": 314
+      "views_gained_last_hour": 321
     },
     {
       "id": "2s_0njK7HZk",
       "title": "YG NEXT MONSTER | CHANYA - 'the grudge'",
       "published_at": "2025-06-15T15:00:09Z",
-      "views": 25733868,
+      "views": 25733901,
       "thumbnail": "https://i.ytimg.com/vi/2s_0njK7HZk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2s_0njK7HZk",
-      "views_gained_last_hour": 199
+      "views_gained_last_hour": 195
     },
     {
       "id": "yejwKiuZMpA",
       "title": "YG NEXT MONSTER | EVELLI - ‘Nosebleeds’",
       "published_at": "2025-05-27T15:00:08Z",
-      "views": 23887144,
+      "views": 23887183,
       "thumbnail": "https://i.ytimg.com/vi/yejwKiuZMpA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yejwKiuZMpA",
       "views_gained_last_hour": 156
@@ -44,23 +44,23 @@
       "id": "ilwHit2aO0A",
       "title": "YG NEXT MONSTER | EVELLI & CHANYA Dance Performance",
       "published_at": "2025-06-20T15:00:07Z",
-      "views": 22653695,
+      "views": 22653806,
       "thumbnail": "https://i.ytimg.com/vi/ilwHit2aO0A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ilwHit2aO0A",
-      "views_gained_last_hour": 508
+      "views_gained_last_hour": 501
     },
     {
       "id": "JPdV4h4Ig3A",
       "title": "YG NEXT MONSTER | EVELLI Dance Performance",
       "published_at": "2025-06-10T15:00:05Z",
-      "views": 12282780,
+      "views": 12282826,
       "thumbnail": "https://i.ytimg.com/vi/JPdV4h4Ig3A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JPdV4h4Ig3A",
-      "views_gained_last_hour": 191
+      "views_gained_last_hour": 208
     }
   ],
-  "total_video_views": 111633734,
-  "views_gained_last_hour": 1367,
+  "total_video_views": 111634019,
+  "views_gained_last_hour": 1381,
   "subscribers_gained_last_day": 0,
   "growth_available": true
 }
