@@ -1,17 +1,6 @@
 {
   "snapshots": [
     {
-      "captured_at": "2026-12-28T00:31:02.473669Z",
-      "subscribers": 431000,
-      "views": {
-        "s_R_ULZaYpk": 27086274,
-        "2s_0njK7HZk": 25740154,
-        "yejwKiuZMpA": 23892575,
-        "ilwHit2aO0A": 22670467,
-        "JPdV4h4Ig3A": 12290214
-      }
-    },
-    {
       "captured_at": "2026-12-28T00:46:15.137699Z",
       "subscribers": 431000,
       "views": {
@@ -1142,6 +1131,17 @@
         "yejwKiuZMpA": 23896461,
         "ilwHit2aO0A": 22682886,
         "JPdV4h4Ig3A": 12295541
+      }
+    },
+    {
+      "captured_at": "2026-12-29T02:45:58.340061Z",
+      "subscribers": 432000,
+      "views": {
+        "s_R_ULZaYpk": 27093522,
+        "2s_0njK7HZk": 25744709,
+        "yejwKiuZMpA": 23896480,
+        "ilwHit2aO0A": 22682939,
+        "JPdV4h4Ig3A": 12295565
       }
     }
   ]
